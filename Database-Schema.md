@@ -1,5 +1,5 @@
 ## `Users`
-| Column name           | Datatype | Details                   |
+| Column name           | Data type | Details                   |
 |-------------------|----------|---------------------------|
 | `id`              | integer  | not null, primary key     |
 | `email`           | string   | not null, indexed, unique |
@@ -14,3 +14,12 @@
 * index on `username, unique: true
 * index on `session_token, unique: true
 ## `Posts`
+| Column name  | Data type | Details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `content`    | string    | not null              |
+| `creator_id` | integer   | not null, indexed, foreign key|
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+* belongs to a `user` referenced with `creator_id`
+* index on `creator_id`
