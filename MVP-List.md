@@ -21,5 +21,19 @@
 * Post creator can remove a comment from another user.
 ### 6. News Feed (1/29/2021, 2 Days)
 * Logged in users have a customized news feed of their own posts and posts' belonging to their friends.
-* Logged in uses can comment and like 
+* Logged in uses can comment and like .
 ### 7. Production README (1/29/2021, .5 Days)
+
+### Bonus: Likes
+* Logged in users can like posts belonging to themselves or other users.
+* Users will have a count of number of likes their post has.
+### Bonus: Notifications
+* Logged in users will get a notifications if another user likes or comments on their post.
+### Bonus: Search
+* Users can search for other users.
+### Bonus: Pictures/albums
+* Users can post pictures and collection of pictures to their profile.
+### Bonus: Comments on a comment
+* Users can comment on comments belonging to other users.
+### Bonus: Messaging
+* Logged in users can message other users in a chat box.
