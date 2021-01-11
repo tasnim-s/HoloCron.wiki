@@ -2,5 +2,5 @@ Welcome to the HoloCron wiki!
 
 # HoloCron Design Documents
 
-* [MVP List] (mvp_list)
-* Schema
+* [MVP List](https://github.com/tasnim-s/HoloCron/wiki/1.-MVP-List)
+* [Schema](https://github.com/tasnim-s/HoloCron/wiki/2.-Schema)
