@@ -1,5 +1,5 @@
 ## `Users`
-| Column            | Datatype | Details                   |
+| Column name           | Datatype | Details                   |
 |-------------------|----------|---------------------------|
 | `id`              | integer  | not null, primary key     |
 | `email`           | string   | not null, indexed, unique |
@@ -13,3 +13,4 @@
 | `updated_at`      | datetime | not null                  |
 * index on `username, unique: true
 * index on `session_token, unique: true
+## `Posts`
