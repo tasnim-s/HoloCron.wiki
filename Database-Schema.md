@@ -60,3 +60,12 @@
 * belongs to a `user` referenced by `user_id`
 * index on `user_id`
 * index on `post_id`
+## `Friends`
+| Column name  | Data type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `friend_id`  | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* `user` referenced by `user_id` has many `friends` referenced by `friend_id`
