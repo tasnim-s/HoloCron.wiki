@@ -21,5 +21,42 @@
 | `creator_id` | integer   | not null, indexed, foreign key|
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
-* belongs to a `user` referenced with `creator_id`
+* belongs to a `creator` referenced with `creator_id`
 * index on `creator_id`
+## `Comments`
+| Column name    | Data type | Details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `content`      | string    | not null                       |
+| `commenter_id` | integer   | not null, indexed, foreign key |
+| `post_id`      | integer   | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
+* belongs to `commenter` referenced by `commenter_id`
+* belongs to `post` referenced by `post_id`
+* index on `commenter_id`
+* index on `post_id`
+## `Likes`
+| Column name  | Data type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `liker_id`   | integer   | not null, indexed, foreign key |
+| `comment_id` | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* belongs to `liker` referenced by `liker_id`
+* belongs to `comment` referenced by `comment_id`
+* index on `liker_id`
+* index on `comment_id`
+## `News Feed` (Joins table)
+| Column name  | Data type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id` | integer   | not null, indexed, foreign key |
+| `post_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* has many `posts` associated through `post_id`
+* belongs to a `user` referenced by `user_id`
+* index on `user_id`
+* index on `post_id`
