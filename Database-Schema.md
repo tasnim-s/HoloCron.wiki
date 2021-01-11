@@ -11,3 +11,5 @@
 | `session_token`   | string   | not null, indexed, unique |
 | `created_at`      | datetime | not null                  |
 | `updated_at`      | datetime | not null                  |
+* index on `username, unique: true
+* index on `session_token, unique: true
