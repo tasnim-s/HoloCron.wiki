@@ -1,1 +1,1 @@
-©Tasnim Saiduzzaman 2020
+Journey through the grand rotunda of visages to delve into a tessellation of the digital persona.
